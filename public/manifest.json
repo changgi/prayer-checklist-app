@@ -1,0 +1,20 @@
+{
+  "short_name": "100일기도",
+  "name": "100일 기도 체크리스트",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0e0d16",
+  "background_color": "#0e0d16"
+}
