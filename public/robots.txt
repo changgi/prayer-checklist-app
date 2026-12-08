@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prayer-checklist-100days.vercel.app/sitemap.xml
